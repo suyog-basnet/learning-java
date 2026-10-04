@@ -1,0 +1,19 @@
+public class Ch63AnonymousClasses {
+    static class Dog{
+        void speak(){
+            System.out.println("WOOF!");
+        }
+    }
+    public static void main(String[] args) {
+        Dog dog1 = new Dog();
+        Dog dog2 = new Dog(){
+            @Override 
+            void speak(){
+                System.out.println("Scooby Doo says *Ruh Roh*"); 
+            }
+        };
+        dog1.speak();
+        dog2.speak();
+
+    }
+}
